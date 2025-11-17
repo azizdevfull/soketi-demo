@@ -1,0 +1,17 @@
+{
+    "debug": true,
+    "port": 6001,
+    "appManager.array.apps": [
+        {
+            "id": "825859",
+            "key": "jbdmclcjxzt9328u2kvw",
+            "secret": "fnjqxzp5mo62zbtdlwdk",
+            "maxConnections": 100,
+            "enableClientMessages": true,
+            "enabled": true,
+            "maxBackendEventsPerSecond": 100,
+            "maxClientEventsPerSecond": 100,
+            "maxReadRequestsPerSecond": 100
+        }
+    ]
+}
